@@ -1,4 +1,4 @@
-## PRACTICAL PROJECT
+### PRACTICAL PROJECT
 # Real World Context
 Payroll software is used by every company with employees. Systems like PaySpace, Sage Payroll,
 and SimplePay all run on the same logic: calculate gross pay, deduct tax, add bonuses, output a
