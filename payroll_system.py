@@ -19,12 +19,18 @@ def cal_bonus(salary, years):
     else:
         return ("No bonus")
 
+# function for UIF
+def cal_uif(salary):
+    uif = salary * 1/100
+    return min(uif, 148.72) # creating a max limit for the deduction
+
 
 # function to print payslip
 def print_payslip(name, salary, years):
     tax = calculate_tax(salary)
     bonus = cal_bonus(salary, years)
-    net_pay = salary - tax + bonus
+    calculated_uif = cal_uif(salary)
+    net_pay = salary - tax - calculated_uif + bonus
 
     print("=" * 40)
     print(f"DATABRIDGE SOLUTIONS - PAYSLIP")
@@ -32,6 +38,7 @@ def print_payslip(name, salary, years):
     print(f"Employee: {name}")
     print(f"Gross Pay: {salary}")
     print(f"Tax deduction: R{tax}")
+    print(f"UIF deduction: R{calculated_uif}")
     print(f"Bonus: R{bonus}")
     print(f"Net Pay: R{net_pay}")
     print("=" * 40)
