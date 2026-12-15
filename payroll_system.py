@@ -26,3 +26,12 @@ def print_payslip(name, salary, years):
     bonus = cal_bonus(salary, years)
     net_pay = salary - tax + bonus
 
+    print("=" * 40)
+    print(f"DATABRIDGE SOLUTIONS - PAYSLIP")
+    print("=" * 40)
+    print(f"Employee: {name}")
+    print(f"Gross Pay: {salary}")
+    print(f"Tax deduction: R{tax}")
+    print(f"Bonus: R{bonus}")
+    print(f"Net Pay: R{net_pay}")
+    print("=" * 40)
