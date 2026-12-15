@@ -17,7 +17,7 @@ def cal_bonus(salary, years):
         bonus = salary * 5/100
         return bonus
     else:
-        return ("No bonus")
+        return 0
 
 # function for UIF
 def cal_uif(salary):
@@ -28,7 +28,7 @@ def cal_uif(salary):
 # function to print payslip
 def print_payslip(name, salary, years):
     tax = calculate_tax(salary)
-    bonus = cal_bonus(salary, years)
+    bonus = float(cal_bonus(salary, years))
     calculated_uif = cal_uif(salary)
     net_pay = salary - tax - calculated_uif + bonus
 
