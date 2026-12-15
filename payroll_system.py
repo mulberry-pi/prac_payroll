@@ -36,9 +36,31 @@ def print_payslip(name, salary, years):
     print(f"DATABRIDGE SOLUTIONS - PAYSLIP")
     print("=" * 40)
     print(f"Employee: {name}")
-    print(f"Gross Pay: {salary}")
-    print(f"Tax deduction: R{tax}")
-    print(f"UIF deduction: R{calculated_uif}")
-    print(f"Bonus: R{bonus}")
-    print(f"Net Pay: R{net_pay}")
+    print(f"Gross Pay: {salary:.2f}")
+    print(f"Tax deduction: R{tax:.2f}")
+    print(f"UIF deduction: R{calculated_uif:.2f}")
+    print(f"Bonus: R{bonus:.2f}")
+    print(f"Net Pay: R{net_pay:.2f}")
     print("=" * 40)
+
+
+# collecting inputs from user - storing in LISTS
+names = []
+salaries = []
+years_employed = []
+
+num_employees = int(input("How many employees are you processing: "))
+
+for employee in range(num_employees):
+    print(f"\n--- Employee {employee + 1} ---")
+    name = input("Enter employee name: ")
+    salary = float(input("Enter employee salary: R"))
+    years = int(input("Enter years employed: "))
+
+    # updating lists
+    names.append(name)
+    salaries.append(salary)
+    years_employed.append(years)
+
+for employee in range(len(names)):
+    print_payslip(names[employee], salaries[employee], years[employee])
