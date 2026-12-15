@@ -32,7 +32,7 @@ def print_payslip(name, salary, years):
     calculated_uif = cal_uif(salary)
     net_pay = salary - tax - calculated_uif + bonus
 
-    print("=" * 40)
+    print("\n"+ "=" * 40)
     print(f"DATABRIDGE SOLUTIONS - PAYSLIP")
     print("=" * 40)
     print(f"Employee: {name}")
@@ -41,7 +41,7 @@ def print_payslip(name, salary, years):
     print(f"UIF deduction: R{calculated_uif:.2f}")
     print(f"Bonus: R{bonus:.2f}")
     print(f"Net Pay: R{net_pay:.2f}")
-    print("=" * 40)
+    print("=" * 40 + "\n")
 
 
 # collecting inputs from user - storing in LISTS
